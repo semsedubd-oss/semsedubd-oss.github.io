@@ -77,123 +77,196 @@ footer{background:#0a0c33;color:#c9ceff;padding:30px 0;font-size:14px}
 footer a{color:#fff}
 .fl{display:flex;flex-wrap:wrap;gap:12px 28px;justify-content:space-between}
 .wa{position:fixed;right:16px;bottom:16px;z-index:30;background:#25d366;color:#fff;border-radius:99px;padding:12px 18px;font-weight:700;text-decoration:none;box-shadow:0 6px 18px rgba(0,0,0,.25)}
+footer{background:var(--foot,#0a0c33)}
+.hero{background:linear-gradient(135deg,var(--h1,#0009b5),var(--h2,#3a45ff))}
+body{font-family:var(--font,'Hind Siliguri'),'Hind Siliguri','Noto Sans Bengali',system-ui,sans-serif}
+.card{border-radius:var(--rad,16px)}
+.hsplit{display:grid;grid-template-columns:1.2fr 1fr;gap:28px;align-items:center}
+.himg{width:100%;max-height:360px;object-fit:cover;border-radius:var(--rad,16px);box-shadow:0 10px 30px rgba(0,0,0,.3)}
+@media (max-width:720px){.hsplit{grid-template-columns:1fr}}
+.cimg{width:100%;height:150px;object-fit:cover;border-radius:calc(var(--rad,16px) - 4px);margin-bottom:8px}
+a.card.lnk{display:block;text-decoration:none;color:inherit}
+.stat{text-align:center}.stat b{display:block;font-size:30px;color:var(--blue)}.stat span{color:var(--mut)}
+.gal{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.gal figure{margin:0}.gal img{width:100%;height:190px;object-fit:cover;border-radius:var(--rad,16px)}.gal figcaption{font-size:14px;color:var(--mut);margin-top:4px}
+.tx{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:center}.tx.left img{order:-1}.tx.top{grid-template-columns:1fr}
+.tx img{width:100%;border-radius:var(--rad,16px)}.tx p{margin:0 0 12px}
+@media (max-width:720px){.tx{grid-template-columns:1fr}}
+.tx:not(:has(img)){grid-template-columns:1fr}
+.banner{padding:14px 0;font-weight:600}.banner .wrap{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:center;text-align:center}
+.banner .btn{padding:6px 14px}
+.vid{position:relative;padding-top:56.25%;border-radius:var(--rad,16px);overflow:hidden}.vid iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
 </style>
 </head>
 <body>
-<header><div class="wrap nav">
-  <a class="brand" href="#top"><img src="icon-192.png" alt="SEMS Academy লোগো"><b>SEMS ACADEMY</b></a>
-  <nav class="menu" aria-label="মেনু"><a href="#courses">কোর্স</a><a href="#why">সুবিধা</a><a href="#how">ভর্তি প্রক্রিয়া</a><a href="#faq">প্রশ্নোত্তর</a><a href="#contact">যোগাযোগ</a></nav>
-  <a class="btn ghost" href="https://semsedubd-oss.github.io/sems/" rel="noopener">স্টুডেন্ট পোর্টাল</a>
-</div></header>
-
-<main id="top">
-<div class="hero"><div class="wrap">
-  <span class="pill">📢 নতুন ভর্তি চলছে</span>
-  <h1>SEMS Academy (সেমস একাডেমী)<br>ঘরে বসেই শিখুন কুরআন, আরবি ও ইংরেজি</h1>
-  <p>লাইভ অনলাইন ক্লাস, নিয়মিত হাজিরা ও হোমওয়ার্ক, মাসিক ফলাফল এবং অভিভাবকের জন্য অগ্রগতি রিপোর্ট — সবকিছু এক জায়গায়, আপনার নিজস্ব স্টুডেন্ট পোর্টালে।</p>
-  <div class="cta"><a class="btn gold" href="#apply">ভর্তির আবেদন করুন</a><a class="btn ghost" style="color:#fff;border-color:#fff" href="https://semsedubd-oss.github.io/sems/" rel="noopener">ইতিমধ্যে ভর্তি? পোর্টালে ঢুকুন</a></div>
-</div></div>
-
-<section id="courses"><div class="wrap">
-  <h2>আমাদের কোর্সসমূহ</h2><p class="sub">আপনার সন্তানের বয়স ও প্রয়োজন অনুযায়ী ক্লাস।</p>
-  <div class="grid">
-    <div class="card"><div class="ic">📖</div><h3>আল কুরআন</h3><p>সহীহ তিলাওয়াত ও তাজবীদ শিক্ষা, ধাপে ধাপে।</p></div>
-    <div class="card"><div class="ic">🕌</div><h3>আরবি ভাষা</h3><p>আরবি পড়া, লেখা ও কথোপকথনের ভিত্তি।</p></div>
-    <div class="card"><div class="ic">📚</div><h3>তাফসীর আল কুরআন</h3><p>কুরআনের অর্থ ও ব্যাখ্যা সহজভাবে বোঝা।</p></div>
-    <div class="card"><div class="ic">🔤</div><h3>ইংরেজি</h3><p>পড়া, লেখা ও বলার দক্ষতা বাড়ানোর ক্লাস।</p></div>
-  </div>
-</div></section>
-
-<section id="why" class="alt"><div class="wrap">
-  <h2>কেন SEMS Academy?</h2><p class="sub">ক্লাসের বাইরেও শিক্ষার্থী ও অভিভাবকের পাশে থাকার ব্যবস্থা।</p>
-  <div class="grid">
-    <div class="card"><div class="ic">🎥</div><h3>লাইভ অনলাইন ক্লাস</h3><p>ক্লাসের সময় পোর্টাল থেকেই এক ট্যাপে ক্লাসে যোগ দেওয়া যায়।</p></div>
-    <div class="card"><div class="ic">✅</div><h3>হাজিরা ও হোমওয়ার্ক</h3><p>প্রতিদিনের হাজিরা, কী পড়ানো হলো ও হোমওয়ার্ক — সবই দেখা যায়।</p></div>
-    <div class="card"><div class="ic">📊</div><h3>মাসিক ফলাফল ও অগ্রগতি</h3><p>উপস্থিতি ও ফলাফলের চার্ট এবং অভিভাবকের জন্য আলাদা লগইন।</p></div>
-    <div class="card"><div class="ic">🔔</div><h3>Telegram রিমাইন্ডার</h3><p>ক্লাসের আগে ও হোমওয়ার্কের সময়ে স্বয়ংক্রিয় বার্তা।</p></div>
-    <div class="card"><div class="ic">🏅</div><h3>ব্যাজ ও উৎসাহ</h3><p>নিয়মিত উপস্থিতি ও ভালো ফলাফলে ব্যাজ।</p></div>
-    <div class="card"><div class="ic">📱</div><h3>ফোনে অ্যাপের মতো</h3><p>পোর্টালটি ফোনের হোম স্ক্রিনে রেখে সহজে খোলা যায়।</p></div>
-  </div>
-</div></section>
-
-<section id="how"><div class="wrap">
-  <h2>ভর্তি হবেন যেভাবে</h2><p class="sub">মাত্র চারটি ধাপ।</p>
-  <div class="steps">
-    <div class="card step"><h3>আবেদন করুন</h3><p>নিচের ফর্মটি পূরণ করে পাঠান।</p></div>
-    <div class="card step"><h3>যোগাযোগ</h3><p>আমরা ফোন/WhatsApp-এ আপনার সাথে কথা বলব।</p></div>
-    <div class="card step"><h3>আইডি ও পিন</h3><p>ভর্তি নিশ্চিত হলে স্টুডেন্ট ও অভিভাবকের আইডি-পিন পাবেন।</p></div>
-    <div class="card step"><h3>ক্লাস শুরু</h3><p>পোর্টালে লগইন করে রুটিন দেখুন ও ক্লাসে যোগ দিন।</p></div>
-  </div>
-</div></section>
-
-<section id="apply" class="alt"><div class="wrap">
-  <h2>ভর্তির আবেদন ফর্ম</h2><p class="sub">তথ্য পাঠানোর পর আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব। আবেদন করলেই ভর্তি নিশ্চিত হয় না — যোগাযোগের পর চূড়ান্ত হবে।</p>
-  <div class="card">
-  <form id="f" novalidate>
-    <div><label for="name">শিক্ষার্থীর নাম *</label><input id="name" autocomplete="name" maxlength="80"></div>
-    <div><label for="cls">কোন কোর্সে ভর্তি হতে চান *</label>
-      <select id="cls"><option value="">— বাছুন —</option><option>Al Quran</option><option>Arabic Language</option><option>Tafseer Al Quran</option><option>English</option><option>একাধিক / নিশ্চিত নই</option></select></div>
-    <div><label for="gender">লিঙ্গ</label><select id="gender"><option value="">— বাছুন —</option><option>ছেলে</option><option>মেয়ে</option></select></div>
-    <div><label for="age">বয়স</label><input id="age" inputmode="numeric" maxlength="3"></div>
-    <div><label for="pname">অভিভাবকের নাম *</label><input id="pname" autocomplete="off" maxlength="80"></div>
-    <div><label for="phone">অভিভাবকের ফোন (WhatsApp হলে ভালো) *</label><input id="phone" type="tel" inputmode="tel" placeholder="01XXXXXXXXX" maxlength="20"></div>
-    <div><label for="sphone">শিক্ষার্থীর ফোন (থাকলে)</label><input id="sphone" type="tel" inputmode="tel" maxlength="20"></div>
-    <div><label for="addr">ঠিকানা / দেশ-শহর</label><input id="addr" maxlength="200"></div>
-    <div class="full"><label for="sub">আগ্রহের বিষয়/স্তর (যেমন: নূরানী, নাজেরা, প্রাথমিক ইংরেজি)</label><input id="sub" maxlength="100"></div>
-    <div class="full"><label for="msg">কিছু জানাতে চাইলে</label><textarea id="msg" rows="3" maxlength="500"></textarea></div>
-    <div class="hp" aria-hidden="true"><label>Website</label><input id="website" tabindex="-1" autocomplete="off"></div>
-    <div class="full"><div id="err" class="msg err" role="alert"></div><div id="ok" class="msg ok" role="status">✅ আপনার আবেদন পাঠানো হয়েছে। আমরা শীঘ্রই যোগাযোগ করব, ইনশাআল্লাহ।</div></div>
-    <div class="full"><button class="btn" id="go" type="submit">আবেদন পাঠান</button></div>
-  </form>
-  </div>
-</div></section>
-
-<section id="faq"><div class="wrap">
-  <h2>সাধারণ প্রশ্নোত্তর</h2><p class="sub">&nbsp;</p>
-  <details><summary>ক্লাস কীভাবে হয়?</summary><p>লাইভ অনলাইনে। ক্লাসের সময় স্টুডেন্ট পোর্টালে ঢুকে সংশ্লিষ্ট ক্লাসের লিংকে যোগ দিতে হয়।</p></details>
-  <details><summary>ভর্তির পর কী পাব?</summary><p>স্টুডেন্টের আইডি ও পিন এবং অভিভাবকের জন্য আলাদা পিন। এগুলো দিয়ে পোর্টালে রুটিন, হোমওয়ার্ক, হাজিরা, ফলাফল ও পেমেন্টের তথ্য দেখা যায়।</p></details>
-  <details><summary>মাসিক ফি কত এবং কীভাবে দিতে হয়?</summary><p>ফি কোর্স অনুযায়ী ভিন্ন। আবেদনের পর আমরা জানাব। ফি মোবাইল ব্যাংকিং বা ব্যাংকের মাধ্যমে পাঠিয়ে পোর্টালে Transaction ID জানাতে হয়।</p></details>
-  <details><summary>বিদেশ থেকে ভর্তি হওয়া যাবে?</summary><p>হ্যাঁ, ইন্টারনেট থাকলে যেকোনো দেশ থেকে ক্লাস করা যায়। আবেদন ফর্মে দেশ/শহর জানান।</p></details>
-</div></section>
-</main>
-
-<footer id="contact"><div class="wrap fl">
-  <div><b>SEMS Academy (সেমস একাডেমী)</b><br>অনলাইন কুরআন, আরবি ও ইংরেজি শিক্ষা</div>
-  <div>📞 <a href="tel:+8801815160722">+880 1815-160722</a><br>💬 <a href="https://wa.me/8801815160722" rel="noopener">WhatsApp-এ মেসেজ</a></div>
-  <div><a href="https://semsedubd-oss.github.io/sems/" rel="noopener">স্টুডেন্ট / অভিভাবক পোর্টাল</a></div>
-</div>
-<div class="wrap" style="margin-top:14px;opacity:.7">© <span id="yr"></span> SEMS Academy। সর্বস্বত্ব সংরক্ষিত।</div></footer>
-<a class="wa" href="https://wa.me/8801815160722?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" rel="noopener" aria-label="WhatsApp">💬 WhatsApp</a>
-
+<div id="app"><header><div class="wrap nav"><a class="brand" href="#top"><img src="icon-192.png" alt="লোগো"><b>SEMS ACADEMY</b></a><nav class="menu" aria-label="মেনু"><a href="#courses">কোর্স</a><a href="#why">সুবিধা</a><a href="#how">ভর্তি প্রক্রিয়া</a><a href="#faq">প্রশ্নোত্তর</a><a href="#contact">যোগাযোগ</a></nav><button class="btn ghost" id="lang" onclick="setLang()" style="padding:6px 12px">English</button><a class="btn ghost" href="https://semsedubd-oss.github.io/sems/" rel="noopener">স্টুডেন্ট পোর্টাল</a></div></header><main id="main"><div class="hero" id="top"><div class="wrap"><div><span class="pill">📢 নতুন ভর্তি চলছে</span><h1>SEMS Academy (সেমস একাডেমী)<br>ঘরে বসেই শিখুন কুরআন, আরবি ও ইংরেজি</h1><p>লাইভ অনলাইন ক্লাস, নিয়মিত হাজিরা ও হোমওয়ার্ক, মাসিক ফলাফল এবং অভিভাবকের জন্য অগ্রগতি রিপোর্ট — সবকিছু এক জায়গায়, আপনার নিজস্ব স্টুডেন্ট পোর্টালে।</p><div class="cta"><a class="btn gold" href="#apply">ভর্তির আবেদন করুন</a><a class="btn ghost" style="color:#fff;border-color:#fff" href="https://semsedubd-oss.github.io/sems/">ইতিমধ্যে ভর্তি? পোর্টালে ঢুকুন</a></div></div></div></div><section id="courses" class=""><div class="wrap"><h2>আমাদের কোর্সসমূহ</h2><p class="sub">আপনার সন্তানের বয়স ও প্রয়োজন অনুযায়ী ক্লাস।</p><div class="grid"><div class="card"><div class="ic">📖</div><h3>আল কুরআন</h3><p>সহীহ তিলাওয়াত ও তাজবীদ শিক্ষা, ধাপে ধাপে।</p></div><div class="card"><div class="ic">🕌</div><h3>আরবি ভাষা</h3><p>আরবি পড়া, লেখা ও কথোপকথনের ভিত্তি।</p></div><div class="card"><div class="ic">📚</div><h3>তাফসীর আল কুরআন</h3><p>কুরআনের অর্থ ও ব্যাখ্যা সহজভাবে বোঝা।</p></div><div class="card"><div class="ic">🔤</div><h3>ইংরেজি</h3><p>পড়া, লেখা ও বলার দক্ষতা বাড়ানোর ক্লাস।</p></div></div></div></section><section id="why" class="alt"><div class="wrap"><h2>কেন SEMS Academy?</h2><p class="sub">ক্লাসের বাইরেও শিক্ষার্থী ও অভিভাবকের পাশে থাকার ব্যবস্থা।</p><div class="grid"><div class="card"><div class="ic">🎥</div><h3>লাইভ অনলাইন ক্লাস</h3><p>ক্লাসের সময় পোর্টাল থেকেই এক ট্যাপে ক্লাসে যোগ দেওয়া যায়।</p></div><div class="card"><div class="ic">✅</div><h3>হাজিরা ও হোমওয়ার্ক</h3><p>প্রতিদিনের হাজিরা, কী পড়ানো হলো ও হোমওয়ার্ক — সবই দেখা যায়।</p></div><div class="card"><div class="ic">📊</div><h3>মাসিক ফলাফল ও অগ্রগতি</h3><p>উপস্থিতি ও ফলাফলের চার্ট এবং অভিভাবকের জন্য আলাদা লগইন।</p></div><div class="card"><div class="ic">🔔</div><h3>Telegram রিমাইন্ডার</h3><p>ক্লাসের আগে ও হোমওয়ার্কের সময়ে স্বয়ংক্রিয় বার্তা।</p></div><div class="card"><div class="ic">🏅</div><h3>ব্যাজ ও উৎসাহ</h3><p>নিয়মিত উপস্থিতি ও ভালো ফলাফলে ব্যাজ।</p></div><div class="card"><div class="ic">📱</div><h3>ফোনে অ্যাপের মতো</h3><p>পোর্টালটি ফোনের হোম স্ক্রিনে রেখে সহজে খোলা যায়।</p></div></div></div></section><section id="how" class=""><div class="wrap"><h2>ভর্তি হবেন যেভাবে</h2><p class="sub">মাত্র চারটি ধাপ।</p><div class="steps"><div class="card step"><h3>আবেদন করুন</h3><p>নিচের ফর্মটি পূরণ করে পাঠান।</p></div><div class="card step"><h3>যোগাযোগ</h3><p>আমরা ফোন/WhatsApp-এ আপনার সাথে কথা বলব।</p></div><div class="card step"><h3>আইডি ও পিন</h3><p>ভর্তি নিশ্চিত হলে স্টুডেন্ট ও অভিভাবকের আইডি-পিন পাবেন।</p></div><div class="card step"><h3>ক্লাস শুরু</h3><p>পোর্টালে লগইন করে রুটিন দেখুন ও ক্লাসে যোগ দিন।</p></div></div></div></section><section id="apply" class="alt"><div class="wrap"><h2>ভর্তির আবেদন ফর্ম</h2><p class="sub">তথ্য পাঠানোর পর আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব। আবেদন করলেই ভর্তি নিশ্চিত হয় না — যোগাযোগের পর চূড়ান্ত হবে।</p><div class="card"><form id="f" novalidate=""><div><label for="name">শিক্ষার্থীর নাম *</label><input id="name" autocomplete="name" maxlength="80"></div><div><label for="cls">কোন কোর্সে ভর্তি হতে চান *</label><select id="cls"><option value="">— বাছুন —</option><option>Al Quran</option><option>Arabic Language</option><option>Tafseer Al Quran</option><option>English</option><option>একাধিক / নিশ্চিত নই</option></select></div><div><label for="gender">লিঙ্গ</label><select id="gender"><option value="">— বাছুন —</option><option value="ছেলে">ছেলে</option><option value="মেয়ে">মেয়ে</option></select></div><div><label for="age">বয়স</label><input id="age" inputmode="numeric" maxlength="3"></div><div><label for="pname">অভিভাবকের নাম *</label><input id="pname" autocomplete="off" maxlength="80"></div><div><label for="phone">অভিভাবকের ফোন (WhatsApp হলে ভালো) *</label><input id="phone" type="tel" inputmode="tel" placeholder="01XXXXXXXXX" maxlength="20"></div><div><label for="sphone">শিক্ষার্থীর ফোন (থাকলে)</label><input id="sphone" type="tel" inputmode="tel" maxlength="20"></div><div><label for="addr">ঠিকানা / দেশ-শহর</label><input id="addr" maxlength="200"></div><div class="full"><label for="sub">আগ্রহের বিষয়/স্তর (যেমন: নূরানী, নাজেরা, প্রাথমিক ইংরেজি)</label><input id="sub" maxlength="100"></div><div class="full"><label for="msg">কিছু জানাতে চাইলে</label><textarea id="msg" rows="3" maxlength="500"></textarea></div><div class="hp" aria-hidden="true"><label>Website</label><input id="website" tabindex="-1" autocomplete="off"></div><div class="full"><div id="err" class="msg err" role="alert"></div><div id="ok" class="msg ok" role="status">✅ আপনার আবেদন পাঠানো হয়েছে। আমরা শীঘ্রই যোগাযোগ করব, ইনশাআল্লাহ।</div></div><div class="full"><button class="btn" id="go" type="submit">আবেদন পাঠান</button></div></form></div></div></section><section id="faq" class=""><div class="wrap"><h2>সাধারণ প্রশ্নোত্তর</h2><details><summary>ক্লাস কীভাবে হয়?</summary><p>লাইভ অনলাইনে। ক্লাসের সময় স্টুডেন্ট পোর্টালে ঢুকে সংশ্লিষ্ট ক্লাসের লিংকে যোগ দিতে হয়।</p></details><details><summary>ভর্তির পর কী পাব?</summary><p>স্টুডেন্টের আইডি ও পিন এবং অভিভাবকের জন্য আলাদা পিন। এগুলো দিয়ে পোর্টালে রুটিন, হোমওয়ার্ক, হাজিরা, ফলাফল ও পেমেন্টের তথ্য দেখা যায়।</p></details><details><summary>মাসিক ফি কত এবং কীভাবে দিতে হয়?</summary><p>ফি কোর্স অনুযায়ী ভিন্ন। আবেদনের পর আমরা জানাব। ফি মোবাইল ব্যাংকিং বা ব্যাংকের মাধ্যমে পাঠিয়ে পোর্টালে Transaction ID জানাতে হয়।</p></details><details><summary>বিদেশ থেকে ভর্তি হওয়া যাবে?</summary><p>হ্যাঁ, ইন্টারনেট থাকলে যেকোনো দেশ থেকে ক্লাস করা যায়। আবেদন ফর্মে দেশ/শহর জানান।</p></details></div></section></main><footer id="contact"><div class="wrap fl"><div><b>SEMS Academy (সেমস একাডেমী)</b><br>অনলাইন কুরআন, আরবি ও ইংরেজি শিক্ষা</div><div>📞 <a href="tel:+8801815160722">+880 1815-160722</a><br>💬 <a href="https://wa.me/8801815160722" rel="noopener">WhatsApp-এ মেসেজ</a></div><div><a href="https://semsedubd-oss.github.io/sems/" rel="noopener">স্টুডেন্ট / অভিভাবক পোর্টাল</a></div></div><div class="wrap" style="margin-top:14px;opacity:.7">© 2026 SEMS Academy। সর্বস্বত্ব সংরক্ষিত।</div></footer><a class="wa" href="https://wa.me/8801815160722?text=%E0%A6%86%E0%A6%B8%E0%A6%B8%E0%A6%BE%E0%A6%B2%E0%A6%BE%E0%A6%AE%E0%A7%81%20%E0%A6%86%E0%A6%B2%E0%A6%BE%E0%A6%87%E0%A6%95%E0%A7%81%E0%A6%AE%2C%20%E0%A6%AD%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%BF%20%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%20%E0%A6%9C%E0%A6%BE%E0%A6%A8%E0%A6%A4%E0%A7%87%20%E0%A6%9A%E0%A6%BE%E0%A6%87" rel="noopener" aria-label="WhatsApp">💬 WhatsApp</a></div>
 <script src="config.js"></script>
 <script>
-document.getElementById('yr').textContent = new Date().getFullYear();
+var DEF = {"v": 1, "theme": {"blue": "#0009b5", "blue2": "#1b24d6", "gold": "#f2b632", "ink": "#161a3a", "bg": "#f6f7ff", "card": "#ffffff", "footer": "#0a0c33", "heroFrom": "#0009b5", "heroTo": "#3a45ff", "radius": "16", "font": "Hind Siliguri"}, "brand": {"name": "SEMS ACADEMY", "logo": "icon-192.png", "portalText": "স্টুডেন্ট পোর্টাল", "portalUrl": "https://semsedubd-oss.github.io/sems/", "portalText_en": "Student Portal"}, "seo": {"title": "SEMS Academy (সেমস একাডেমী) — অনলাইন কুরআন, আরবি ও ইংরেজি ক্লাস | ভর্তি চলছে", "desc": "SEMS Academy (সেমস একাডেমী): লাইভ অনলাইন ক্লাসে আল কুরআন, আরবি ভাষা, তাফসীর ও ইংরেজি শিক্ষা। অনলাইনে ভর্তির আবেদন করুন।", "title_en": "SEMS Academy — Online Quran, Arabic & English Classes | Admissions Open", "desc_en": "SEMS Academy: live online classes in Al Quran, Arabic, Tafseer and English. Apply for admission online."}, "footer": {"menu": "যোগাযোগ", "line1": "SEMS Academy (সেমস একাডেমী)", "line2": "অনলাইন কুরআন, আরবি ও ইংরেজি শিক্ষা", "phone": "+880 1815-160722", "wa": "8801815160722", "waText": "WhatsApp-এ মেসেজ", "portalText": "স্টুডেন্ট / অভিভাবক পোর্টাল", "copy": "SEMS Academy। সর্বস্বত্ব সংরক্ষিত।", "menu_en": "Contact", "line1_en": "SEMS Academy", "line2_en": "Online Quran, Arabic & English learning", "waText_en": "Message on WhatsApp", "portalText_en": "Student / Parent Portal", "copy_en": "SEMS Academy. All rights reserved."}, "wa": {"show": true, "label": "💬 WhatsApp", "msg": "আসসালামু আলাইকুম, ভর্তি সম্পর্কে জানতে চাই", "label_en": "💬 WhatsApp", "msg_en": "Assalamu alaikum, I would like to know about admission"}, "sections": [{"id": "top", "type": "hero", "show": true, "menu": "", "pill": "📢 নতুন ভর্তি চলছে", "title": "SEMS Academy (সেমস একাডেমী)\nঘরে বসেই শিখুন কুরআন, আরবি ও ইংরেজি", "text": "লাইভ অনলাইন ক্লাস, নিয়মিত হাজিরা ও হোমওয়ার্ক, মাসিক ফলাফল এবং অভিভাবকের জন্য অগ্রগতি রিপোর্ট — সবকিছু এক জায়গায়, আপনার নিজস্ব স্টুডেন্ট পোর্টালে।", "btn1": {"text": "ভর্তির আবেদন করুন", "url": "#apply", "text_en": "Apply for admission"}, "btn2": {"text": "ইতিমধ্যে ভর্তি? পোর্টালে ঢুকুন", "url": "https://semsedubd-oss.github.io/sems/", "text_en": "Already enrolled? Open the portal"}, "image": "", "pill_en": "📢 Admissions open", "title_en": "SEMS Academy\nLearn Quran, Arabic & English from home", "text_en": "Live online classes, regular attendance and homework, monthly results and progress reports for parents — all in one place, in your own student portal."}, {"id": "courses", "type": "cards", "show": true, "alt": false, "menu": "কোর্স", "title": "আমাদের কোর্সসমূহ", "sub": "আপনার সন্তানের বয়স ও প্রয়োজন অনুযায়ী ক্লাস।", "items": [{"icon": "📖", "img": "", "title": "আল কুরআন", "text": "সহীহ তিলাওয়াত ও তাজবীদ শিক্ষা, ধাপে ধাপে।", "title_en": "Al Quran", "text_en": "Correct recitation and Tajweed, step by step."}, {"icon": "🕌", "img": "", "title": "আরবি ভাষা", "text": "আরবি পড়া, লেখা ও কথোপকথনের ভিত্তি।", "title_en": "Arabic Language", "text_en": "Foundations of reading, writing and speaking Arabic."}, {"icon": "📚", "img": "", "title": "তাফসীর আল কুরআন", "text": "কুরআনের অর্থ ও ব্যাখ্যা সহজভাবে বোঝা।", "title_en": "Tafseer Al Quran", "text_en": "Understand the meaning and explanation of the Quran simply."}, {"icon": "🔤", "img": "", "title": "ইংরেজি", "text": "পড়া, লেখা ও বলার দক্ষতা বাড়ানোর ক্লাস।", "title_en": "English", "text_en": "Classes to build reading, writing and speaking skills."}], "menu_en": "Courses", "title_en": "Our Courses", "sub_en": "Classes suited to your child's age and needs."}, {"id": "why", "type": "cards", "show": true, "alt": true, "menu": "সুবিধা", "title": "কেন SEMS Academy?", "sub": "ক্লাসের বাইরেও শিক্ষার্থী ও অভিভাবকের পাশে থাকার ব্যবস্থা।", "items": [{"icon": "🎥", "img": "", "title": "লাইভ অনলাইন ক্লাস", "text": "ক্লাসের সময় পোর্টাল থেকেই এক ট্যাপে ক্লাসে যোগ দেওয়া যায়।", "title_en": "Live online classes", "text_en": "Join class with one tap from the portal at class time."}, {"icon": "✅", "img": "", "title": "হাজিরা ও হোমওয়ার্ক", "text": "প্রতিদিনের হাজিরা, কী পড়ানো হলো ও হোমওয়ার্ক — সবই দেখা যায়।", "title_en": "Attendance & homework", "text_en": "Daily attendance, what was taught and homework — all visible."}, {"icon": "📊", "img": "", "title": "মাসিক ফলাফল ও অগ্রগতি", "text": "উপস্থিতি ও ফলাফলের চার্ট এবং অভিভাবকের জন্য আলাদা লগইন।", "title_en": "Monthly results & progress", "text_en": "Attendance and result charts, plus a separate parent login."}, {"icon": "🔔", "img": "", "title": "Telegram রিমাইন্ডার", "text": "ক্লাসের আগে ও হোমওয়ার্কের সময়ে স্বয়ংক্রিয় বার্তা।", "title_en": "Telegram reminders", "text_en": "Automatic messages before class and at homework time."}, {"icon": "🏅", "img": "", "title": "ব্যাজ ও উৎসাহ", "text": "নিয়মিত উপস্থিতি ও ভালো ফলাফলে ব্যাজ।", "title_en": "Badges & encouragement", "text_en": "Badges for regular attendance and good results."}, {"icon": "📱", "img": "", "title": "ফোনে অ্যাপের মতো", "text": "পোর্টালটি ফোনের হোম স্ক্রিনে রেখে সহজে খোলা যায়।", "title_en": "Works like an app", "text_en": "Keep the portal on your phone home screen and open it easily."}], "menu_en": "Why us", "title_en": "Why SEMS Academy?", "sub_en": "Support for students and parents beyond the classroom."}, {"id": "how", "type": "steps", "show": true, "alt": false, "menu": "ভর্তি প্রক্রিয়া", "title": "ভর্তি হবেন যেভাবে", "sub": "মাত্র চারটি ধাপ।", "items": [{"title": "আবেদন করুন", "text": "নিচের ফর্মটি পূরণ করে পাঠান।", "title_en": "Apply", "text_en": "Fill in the form below and send it."}, {"title": "যোগাযোগ", "text": "আমরা ফোন/WhatsApp-এ আপনার সাথে কথা বলব।", "title_en": "We contact you", "text_en": "We will talk to you by phone/WhatsApp."}, {"title": "আইডি ও পিন", "text": "ভর্তি নিশ্চিত হলে স্টুডেন্ট ও অভিভাবকের আইডি-পিন পাবেন।", "title_en": "ID & PIN", "text_en": "Once admission is confirmed you get student and parent ID-PINs."}, {"title": "ক্লাস শুরু", "text": "পোর্টালে লগইন করে রুটিন দেখুন ও ক্লাসে যোগ দিন।", "title_en": "Start classes", "text_en": "Log in to the portal, see your routine and join classes."}], "menu_en": "How to enrol", "title_en": "How to get admitted", "sub_en": "Just four steps."}, {"id": "apply", "type": "apply", "show": true, "alt": true, "menu": "", "title": "ভর্তির আবেদন ফর্ম", "sub": "তথ্য পাঠানোর পর আমরা শীঘ্রই আপনার সাথে যোগাযোগ করব। আবেদন করলেই ভর্তি নিশ্চিত হয় না — যোগাযোগের পর চূড়ান্ত হবে।", "courses": "Al Quran\nArabic Language\nTafseer Al Quran\nEnglish\nএকাধিক / নিশ্চিত নই", "submit": "আবেদন পাঠান", "title_en": "Admission Application Form", "sub_en": "After you submit, we will contact you soon. Applying does not confirm admission — it is final after we talk.", "submit_en": "Submit application"}, {"id": "faq", "type": "faq", "show": true, "alt": false, "menu": "প্রশ্নোত্তর", "title": "সাধারণ প্রশ্নোত্তর", "sub": "", "items": [{"q": "ক্লাস কীভাবে হয়?", "a": "লাইভ অনলাইনে। ক্লাসের সময় স্টুডেন্ট পোর্টালে ঢুকে সংশ্লিষ্ট ক্লাসের লিংকে যোগ দিতে হয়।", "q_en": "How are classes held?", "a_en": "Live online. At class time, log in to the student portal and join the class link."}, {"q": "ভর্তির পর কী পাব?", "a": "স্টুডেন্টের আইডি ও পিন এবং অভিভাবকের জন্য আলাদা পিন। এগুলো দিয়ে পোর্টালে রুটিন, হোমওয়ার্ক, হাজিরা, ফলাফল ও পেমেন্টের তথ্য দেখা যায়।", "q_en": "What do I get after admission?", "a_en": "A student ID and PIN, and a separate PIN for parents. With these you can see routine, homework, attendance, results and payment details in the portal."}, {"q": "মাসিক ফি কত এবং কীভাবে দিতে হয়?", "a": "ফি কোর্স অনুযায়ী ভিন্ন। আবেদনের পর আমরা জানাব। ফি মোবাইল ব্যাংকিং বা ব্যাংকের মাধ্যমে পাঠিয়ে পোর্টালে Transaction ID জানাতে হয়।", "q_en": "What is the monthly fee and how is it paid?", "a_en": "The fee depends on the course. We will tell you after you apply. Pay via mobile banking or bank and enter the Transaction ID in the portal."}, {"q": "বিদেশ থেকে ভর্তি হওয়া যাবে?", "a": "হ্যাঁ, ইন্টারনেট থাকলে যেকোনো দেশ থেকে ক্লাস করা যায়। আবেদন ফর্মে দেশ/শহর জানান।", "q_en": "Can I enrol from abroad?", "a_en": "Yes, you can attend from any country with internet. Mention your country/city in the form."}], "menu_en": "FAQ", "title_en": "Frequently Asked Questions"}]};
+var LANG = 'bn'; try { if (localStorage.getItem('sems_lang') === 'en') LANG = 'en'; } catch (x) {}
+var CUR = null;
+var FT = {
+  bn: { name: 'শিক্ষার্থীর নাম *', course: 'কোন কোর্সে ভর্তি হতে চান *', pick: '— বাছুন —', gender: 'লিঙ্গ', boy: 'ছেলে', girl: 'মেয়ে', age: 'বয়স', pname: 'অভিভাবকের নাম *', phone: 'অভিভাবকের ফোন (WhatsApp হলে ভালো) *', sphone: 'শিক্ষার্থীর ফোন (থাকলে)', addr: 'ঠিকানা / দেশ-শহর', sub: 'আগ্রহের বিষয়/স্তর (যেমন: নূরানী, নাজেরা, প্রাথমিক ইংরেজি)', msg: 'কিছু জানাতে চাইলে', ok: '✅ আপনার আবেদন পাঠানো হয়েছে। আমরা শীঘ্রই যোগাযোগ করব, ইনশাআল্লাহ।', vName: 'শিক্ষার্থীর নাম লিখুন', vCourse: 'কোন কোর্সে ভর্তি হতে চান বাছুন', vPname: 'অভিভাবকের নাম লিখুন', vPhone: 'অভিভাবকের সঠিক ফোন নম্বর দিন', closed: 'ফর্মটি এখনো চালু হয়নি। দয়া করে WhatsApp-এ যোগাযোগ করুন।', sending: 'পাঠানো হচ্ছে…', net: 'নেটওয়ার্ক সমস্যা। আবার চেষ্টা করুন বা WhatsApp-এ জানান।', fail: 'পাঠানো যায়নি, আবার চেষ্টা করুন।', other: 'English', menu: 'মেনু' },
+  en: { name: 'Student\'s name *', course: 'Course you want to join *', pick: '— Select —', gender: 'Gender', boy: 'Boy', girl: 'Girl', age: 'Age', pname: 'Parent\'s name *', phone: 'Parent\'s phone (WhatsApp preferred) *', sphone: 'Student\'s phone (if any)', addr: 'Address / Country-City', sub: 'Interest / level (e.g. Noorani, Nazera, beginner English)', msg: 'Anything else you would like to tell us', ok: '✅ Your application has been sent. We will contact you soon, in sha Allah.', vName: 'Please enter the student\'s name', vCourse: 'Please select a course', vPname: 'Please enter the parent\'s name', vPhone: 'Please enter a valid parent phone number', closed: 'The form is not active yet. Please contact us on WhatsApp.', sending: 'Sending…', net: 'Network problem. Please try again or message us on WhatsApp.', fail: 'Could not send. Please try again.', other: 'বাংলা', menu: 'Menu' }
+};
+function loc(o) {
+  if (Array.isArray(o)) return o.map(loc);
+  if (o && typeof o === 'object') {
+    var r = {}, k;
+    for (k in o) { if (/_en$/.test(k)) continue; var v = o[k]; if (LANG === 'en' && typeof o[k + '_en'] === 'string' && o[k + '_en'].trim()) v = o[k + '_en']; r[k] = loc(v); }
+    return r;
+  }
+  return o;
+}
+function setLang() { LANG = LANG === 'en' ? 'bn' : 'en'; try { localStorage.setItem('sems_lang', LANG); } catch (x) {} document.documentElement.lang = LANG; safeR(CUR); }
 var $ = function (i) { return document.getElementById(i); };
-$('f').addEventListener('submit', function (ev) {
-  ev.preventDefault();
-  var er = $('err'), ok = $('ok'); er.style.display = 'none'; ok.style.display = 'none';
-  var g = function (i) { return $(i).value.trim(); };
-  var phoneDigits = g('phone').replace(/[^0-9]/g, '');
-  var bad = '';
-  if (g('name').length < 2) bad = 'শিক্ষার্থীর নাম লিখুন';
-  else if (!g('cls')) bad = 'কোন কোর্সে ভর্তি হতে চান বাছুন';
-  else if (g('pname').length < 2) bad = 'অভিভাবকের নাম লিখুন';
-  else if (phoneDigits.length < 10) bad = 'অভিভাবকের সঠিক ফোন নম্বর দিন';
-  if (bad) { er.textContent = bad; er.style.display = 'block'; return; }
-  if (!window.EXEC_URL || window.EXEC_URL.indexOf('https://') !== 0) { er.textContent = 'ফর্মটি এখনো চালু হয়নি। দয়া করে WhatsApp-এ যোগাযোগ করুন।'; er.style.display = 'block'; return; }
-  var b = $('go'); b.disabled = true; b.textContent = 'পাঠানো হচ্ছে…';
-  var data = { name: g('name'), cls: g('cls'), gender: g('gender'), age: g('age'), parentName: g('pname'), phone: g('phone'), studentPhone: g('sphone'), address: g('addr'), subject: g('sub'), message: g('msg'), website: g('website') };
-  fetch(window.EXEC_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn: 'admissionSubmit', args: [data] }) })
-    .then(function (r) { return r.json(); })
-    .then(function (j) {
-      if (j && j.e) throw new Error(j.e);
-      var r = j && j.r;
-      if (r && r.ok) { $('f').reset(); ok.style.display = 'block'; ok.scrollIntoView({ block: 'center' }); }
-      else { er.textContent = (r && r.error) || 'পাঠানো যায়নি, আবার চেষ্টা করুন।'; er.style.display = 'block'; }
-    })
-    .catch(function () { er.textContent = 'নেটওয়ার্ক সমস্যা। আবার চেষ্টা করুন বা WhatsApp-এ জানান।'; er.style.display = 'block'; })
-    .then(function () { b.disabled = false; b.textContent = 'আবেদন পাঠান'; });
-});
+function e(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]; }); }
+function br(s) { return e(s).replace(/\n/g, '<br>'); }
+function u(s) { s = String(s == null ? '' : s).trim(); if (/^(javascript|data|vbscript):/i.test(s)) return '#'; return e(s); }
+function mg(a, b) { var o = {}, k; for (k in a) o[k] = a[k]; for (k in (b || {})) if (b[k] !== undefined && b[k] !== null) o[k] = b[k]; return o; }
+function hex(v, d) { return /^#[0-9a-f]{6}$/i.test(v || '') ? v : d; }
+function lum(h) { var n = parseInt(h.slice(1), 16), r = n >> 16, g = (n >> 8) & 255, b = n & 255; return (0.299 * r + 0.587 * g + 0.114 * b) / 255; }
+var FONTS = ['Hind Siliguri', 'Noto Sans Bengali', 'Anek Bangla', 'Baloo Da 2', 'Tiro Bangla', 'Noto Serif Bengali'];
+function btn(b, cls, sty) {
+  if (!b || !b.text) return '';
+  var url = b.url || '#', ext = /^https?:/i.test(url) && url.indexOf(location.host) < 0;
+  return '<a class="btn ' + cls + '"' + (sty ? ' style="' + sty + '"' : '') + ' href="' + u(url) + '"' + (ext ? ' rel="noopener"' : '') + '>' + e(b.text) + '</a>';
+}
+function themeCss(t) {
+  var D = DEF.theme, c = function (k) { return hex(t[k], D[k]); };
+  var r = parseInt(t.radius, 10); if (!(r >= 0 && r <= 40)) r = 16;
+  var f = FONTS.indexOf(t.font) >= 0 ? t.font : D.font;
+  if (f !== 'Hind Siliguri' && !document.getElementById('fnt')) {
+    var l = document.createElement('link'); l.id = 'fnt'; l.rel = 'stylesheet'; l.href = 'https://fonts.googleapis.com/css2?family=' + f.replace(/ /g, '+') + ':wght@400;500;600;700&display=swap'; document.head.appendChild(l);
+  }
+  return '@media (prefers-color-scheme:no-preference),(prefers-color-scheme:light){:root{--blue:' + c('blue') + ';--blue2:' + c('blue2') + ';--ink:' + c('ink') + ';--bg:' + c('bg') + ';--card:' + c('card') + '}}' +
+    ':root{--gold:' + c('gold') + ';--foot:' + c('footer') + ';--h1:' + c('heroFrom') + ';--h2:' + c('heroTo') + ';--rad:' + r + 'px;--font:"' + f + '"}';
+}
+function formHtml(s) {
+  var F = FT[LANG];
+  var opts = String(s.courses || '').split('\n').map(function (x) { return x.trim(); }).filter(Boolean).map(function (x) { return '<option>' + e(x) + '</option>'; }).join('');
+  return '<form id="f" novalidate>' +
+    '<div><label for="name">' + F.name + '</label><input id="name" autocomplete="name" maxlength="80"></div>' +
+    '<div><label for="cls">' + F.course + '</label><select id="cls"><option value="">' + F.pick + '</option>' + opts + '</select></div>' +
+    '<div><label for="gender">' + F.gender + '</label><select id="gender"><option value="">' + F.pick + '</option><option value="ছেলে">' + F.boy + '</option><option value="মেয়ে">' + F.girl + '</option></select></div>' +
+    '<div><label for="age">' + F.age + '</label><input id="age" inputmode="numeric" maxlength="3"></div>' +
+    '<div><label for="pname">' + F.pname + '</label><input id="pname" autocomplete="off" maxlength="80"></div>' +
+    '<div><label for="phone">' + F.phone + '</label><input id="phone" type="tel" inputmode="tel" placeholder="01XXXXXXXXX" maxlength="20"></div>' +
+    '<div><label for="sphone">' + F.sphone + '</label><input id="sphone" type="tel" inputmode="tel" maxlength="20"></div>' +
+    '<div><label for="addr">' + F.addr + '</label><input id="addr" maxlength="200"></div>' +
+    '<div class="full"><label for="sub">' + F.sub + '</label><input id="sub" maxlength="100"></div>' +
+    '<div class="full"><label for="msg">' + F.msg + '</label><textarea id="msg" rows="3" maxlength="500"></textarea></div>' +
+    '<div class="hp" aria-hidden="true"><label>Website</label><input id="website" tabindex="-1" autocomplete="off"></div>' +
+    '<div class="full"><div id="err" class="msg err" role="alert"></div><div id="ok" class="msg ok" role="status">' + F.ok + '</div></div>' +
+    '<div class="full"><button class="btn" id="go" type="submit">' + e(s.submit || 'আবেদন পাঠান') + '</button></div></form>';
+}
+function secHtml(s) {
+  var id = e(s.id || ''), al = s.alt ? ' alt' : '', head = (s.title ? '<h2>' + e(s.title) + '</h2>' : '') + (s.sub ? '<p class="sub">' + e(s.sub) + '</p>' : ''), it = s.items || [];
+  switch (s.type) {
+    case 'hero':
+      return '<div class="hero" id="' + id + '"><div class="wrap' + (s.image ? ' hsplit' : '') + '"><div>' + (s.pill ? '<span class="pill">' + e(s.pill) + '</span>' : '') + '<h1>' + br(s.title) + '</h1>' + (s.text ? '<p>' + br(s.text) + '</p>' : '') +
+        '<div class="cta">' + btn(s.btn1, 'gold') + btn(s.btn2, 'ghost', 'color:#fff;border-color:#fff') + '</div></div>' + (s.image ? '<img class="himg" src="' + u(s.image) + '" alt="">' : '') + '</div></div>';
+    case 'banner': {
+      var bg = hex(s.color, '#f2b632'), tc = lum(bg) > 0.55 ? '#241a00' : '#ffffff';
+      return '<div class="banner" id="' + id + '" style="background:' + bg + ';color:' + tc + '"><div class="wrap"><span>' + br(s.text) + '</span>' + btn(s.btn, 'ghost', 'color:' + tc + ';border-color:' + tc) + '</div></div>';
+    }
+    case 'cards':
+      return '<section id="' + id + '" class="' + al.trim() + '"><div class="wrap">' + head + '<div class="grid">' + it.map(function (c) {
+        var inner = (c.img ? '<img class="cimg" loading="lazy" src="' + u(c.img) + '" alt="' + e(c.title) + '">' : (c.icon ? '<div class="ic">' + e(c.icon) + '</div>' : '')) + '<h3>' + e(c.title) + '</h3>' + (c.text ? '<p>' + br(c.text) + '</p>' : '');
+        return c.url ? '<a class="card lnk" href="' + u(c.url) + '">' + inner + '</a>' : '<div class="card">' + inner + '</div>';
+      }).join('') + '</div></div></section>';
+    case 'steps':
+      return '<section id="' + id + '" class="' + al.trim() + '"><div class="wrap">' + head + '<div class="steps">' + it.map(function (c) { return '<div class="card step"><h3>' + e(c.title) + '</h3><p>' + br(c.text) + '</p></div>'; }).join('') + '</div></div></section>';
+    case 'stats':
+      return '<section id="' + id + '" class="' + al.trim() + '"><div class="wrap">' + head + '<div class="grid stats">' + it.map(function (c) { return '<div class="card stat"><b>' + e(c.num) + '</b><span>' + e(c.label) + '</span></div>'; }).join('') + '</div></div></section>';
+    case 'faq':
+      return '<section id="' + id + '" class="' + al.trim() + '"><div class="wrap">' + head + it.map(function (c) { return '<details><summary>' + e(c.q) + '</summary><p>' + br(c.a) + '</p></details>'; }).join('') + '</div></section>';
+    case 'gallery':
+      return '<section id="' + id + '" class="' + al.trim() + '"><div class="wrap">' + head + '<div class="gal">' + it.map(function (c) { return '<figure><img loading="lazy" src="' + u(c.img) + '" alt="' + e(c.cap) + '">' + (c.cap ? '<figcaption>' + e(c.cap) + '</figcaption>' : '') + '</figure>'; }).join('') + '</div></div></section>';
+    case 'text': {
+      var paras = String(s.body || '').split(/\n\s*\n/).map(function (p) { return '<p>' + br(p) + '</p>'; }).join('');
+      var pos = s.imgPos === 'left' ? ' left' : (s.imgPos === 'top' ? ' top' : '');
+      return '<section id="' + id + '" class="' + al.trim() + '"><div class="wrap">' + head + '<div class="tx' + pos + '">' + (s.image ? '<img loading="lazy" src="' + u(s.image) + '" alt="">' : '') + '<div class="txb">' + paras + btn(s.btn, '') + '</div></div></div></section>';
+    }
+    case 'video': {
+      var m = String(s.url || '').match(/(?:youtu\.be\/|v=|embed\/|shorts\/)([\w-]{11})/);
+      return '<section id="' + id + '" class="' + al.trim() + '"><div class="wrap">' + head + (m ? '<div class="vid"><iframe src="https://www.youtube-nocookie.com/embed/' + m[1] + '" allowfullscreen loading="lazy" title="ভিডিও"></iframe></div>' : '') + '</div></section>';
+    }
+    case 'apply':
+      return '<section id="' + id + '" class="' + al.trim() + '"><div class="wrap">' + head + '<div class="card">' + formHtml(s) + '</div></div></section>';
+  }
+  return '';
+}
+function R(cfg) {
+  cfg = cfg || DEF; CUR = cfg; var Dl = loc(DEF); cfg = loc(cfg); var FL = FT[LANG];
+  document.documentElement.lang = LANG;
+  var t = mg(Dl.theme, cfg.theme), b = mg(Dl.brand, cfg.brand), f = mg(Dl.footer, cfg.footer), wa = mg(Dl.wa, cfg.wa), seo = mg(Dl.seo, cfg.seo);
+  var secs = (cfg.sections && cfg.sections.length ? cfg.sections : Dl.sections).filter(function (s) { return s && s.show !== false; });
+  var st = $('themeCss'); if (!st) { st = document.createElement('style'); st.id = 'themeCss'; document.head.appendChild(st); } st.textContent = themeCss(t);
+  var menu = secs.filter(function (s) { return s.menu; }).map(function (s) { return '<a href="#' + e(s.id) + '">' + e(s.menu) + '</a>'; }).join('') + (f.menu ? '<a href="#contact">' + e(f.menu) + '</a>' : '');
+  var digits = String(f.wa || '').replace(/[^0-9]/g, ''), tel = String(f.phone || '').replace(/[^0-9+]/g, '');
+  var html = '<header><div class="wrap nav"><a class="brand" href="#top">' + (b.logo ? '<img src="' + u(b.logo) + '" alt="লোগো">' : '') + '<b>' + e(b.name) + '</b></a><nav class="menu" aria-label="' + FL.menu + '">' + menu + '</nav><button class="btn ghost" id="lang" onclick="setLang()" style="padding:6px 12px">' + FL.other + '</button>' +
+    (b.portalText ? '<a class="btn ghost" href="' + u(b.portalUrl) + '" rel="noopener">' + e(b.portalText) + '</a>' : '') + '</div></header><main id="main">' + secs.map(secHtml).join('') + '</main>' +
+    '<footer id="contact"><div class="wrap fl"><div><b>' + e(f.line1) + '</b><br>' + e(f.line2) + '</div><div>' + (f.phone ? '📞 <a href="tel:' + e(tel) + '">' + e(f.phone) + '</a><br>' : '') + (digits ? '💬 <a href="https://wa.me/' + digits + '" rel="noopener">' + e(f.waText) + '</a>' : '') + '</div>' +
+    (b.portalUrl && f.portalText ? '<div><a href="' + u(b.portalUrl) + '" rel="noopener">' + e(f.portalText) + '</a></div>' : '') + '</div><div class="wrap" style="margin-top:14px;opacity:.7">© ' + new Date().getFullYear() + ' ' + e(f.copy) + '</div></footer>' +
+    (wa.show !== false && digits ? '<a class="wa" href="https://wa.me/' + digits + '?text=' + encodeURIComponent(wa.msg || '') + '" rel="noopener" aria-label="WhatsApp">' + e(wa.label) + '</a>' : '');
+  $('app').innerHTML = html;
+  if (seo.title) document.title = seo.title;
+  var md = document.querySelector('meta[name=description]'); if (md && seo.desc) md.setAttribute('content', seo.desc);
+  bindForm();
+  if (location.hash && !PREVIEW) { var el = document.getElementById(location.hash.slice(1)); if (el) el.scrollIntoView(); }
+}
+function bindForm() {
+  var f = $('f'); if (!f) return; var F = FT[LANG];
+  f.addEventListener('submit', function (ev) {
+    ev.preventDefault();
+    var er = $('err'), ok = $('ok'); er.style.display = 'none'; ok.style.display = 'none';
+    var g = function (i) { return $(i).value.trim(); };
+    var phoneDigits = g('phone').replace(/[^0-9]/g, '');
+    var bad = '';
+    if (g('name').length < 2) bad = F.vName;
+    else if (!g('cls')) bad = F.vCourse;
+    else if (g('pname').length < 2) bad = F.vPname;
+    else if (phoneDigits.length < 10) bad = F.vPhone;
+    if (bad) { er.textContent = bad; er.style.display = 'block'; return; }
+    if (!window.EXEC_URL || window.EXEC_URL.indexOf('https://') !== 0) { er.textContent = F.closed; er.style.display = 'block'; return; }
+    var b = $('go'), lbl = b.textContent; b.disabled = true; b.textContent = F.sending;
+    var data = { name: g('name'), cls: g('cls'), gender: g('gender'), age: g('age'), parentName: g('pname'), phone: g('phone'), studentPhone: g('sphone'), address: g('addr'), subject: g('sub'), message: g('msg'), website: g('website') };
+    fetch(window.EXEC_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn: 'admissionSubmit', args: [data] }) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        if (j && j.e) throw new Error(j.e);
+        var r = j && j.r;
+        if (r && r.ok) { f.reset(); ok.style.display = 'block'; ok.scrollIntoView({ block: 'center' }); }
+        else { er.textContent = (r && r.error) || F.fail; er.style.display = 'block'; }
+      })
+      .catch(function () { er.textContent = F.net; er.style.display = 'block'; })
+      .then(function () { b.disabled = false; b.textContent = lbl; });
+  });
+}
+var PREVIEW = /[?&]preview=1/.test(location.search);
+function safeR(cfg) { try { R(cfg); } catch (x) { if (cfg !== DEF) { try { R(DEF); } catch (y) {} } } }
+(function () {
+  if (PREVIEW) {
+    addEventListener('message', function (ev) { if (ev.source === parent && ev.data && ev.data.sems === 'cfg') safeR(ev.data.cfg); });
+    safeR(DEF); try { parent.postMessage({ sems: 'ready' }, '*'); } catch (x) {}
+    return;
+  }
+  var cached = null; try { cached = JSON.parse(localStorage.getItem('sems_site') || 'null'); } catch (x) {}
+  safeR(cached && cached.cfg ? cached.cfg : DEF);
+  if (window.EXEC_URL && window.EXEC_URL.indexOf('https://') === 0) {
+    fetch(window.EXEC_URL, { method: 'POST', headers: { 'Content-Type': 'text/plain;charset=utf-8' }, body: JSON.stringify({ fn: 'sitePublic', args: [] }) })
+      .then(function (r) { return r.json(); })
+      .then(function (j) {
+        var r = j && j.r; if (!r || !r.ok) return;
+        if (!r.cfg) { try { localStorage.removeItem('sems_site'); } catch (x) {} if (cached) safeR(DEF); return; }
+        if (cached && cached.ver === r.ver) return;
+        try { localStorage.setItem('sems_site', JSON.stringify({ ver: r.ver, cfg: r.cfg })); } catch (x) {}
+        safeR(r.cfg);
+      }).catch(function () {});
+  }
+})();
+
 </script>
 </body>
 </html>
